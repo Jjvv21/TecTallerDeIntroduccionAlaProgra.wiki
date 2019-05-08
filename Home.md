@@ -1,0 +1,1 @@
+El juego 2048 poseé una logica interior capáz de ser superada a travez de un programa creado a partir de recursion tal y como es el caso para este proyecto, los movimientos son predecibles desde el razonamiento, solo existe una aleatoriedad al parecer y se deja entrever con los numeros dos y cuatro que aparecen al existir un espacio vacio despues de ejecutar un movimiento. 
