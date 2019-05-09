@@ -1,4 +1,4 @@
-El programa presenta una serie de errores que forman parte de semantica recursiva mal planeada y planteada.
+El programa presenta una pocos errores que forman parte de una semantica recursiva mal planeada y planteada.
 
 
 1-Los primeros dias de desarrollo se basaron en crear la matriz y pensar en la logica del juego 
@@ -13,4 +13,6 @@ El programa presenta una serie de errores que forman parte de semantica recursiv
 
 6-Dos dias despues tengo creada las funciones de movimiento.
 
-7-Posterior al punto 6 un dia despues me dispongo a probar la matriz para darme cuenta de que existen errores.
+7-Posterior al punto 6 un dia después me dispongo a probar la matriz para darme cuenta de que existen errores relacionados directamente con la recursividad y el espacio que necesita en memoria cada llamada. 
+
+8-En el juego deberia existir un marcador y un temporizador, que deberian ser desarrollados con la ayuda de los  hilos.
